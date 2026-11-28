@@ -56,7 +56,9 @@ for (const lang of ['de','en']) {
   if ((html.match(/<details\b/g) || []).length !== 7) throw new Error('Seven information disclosures are required');
   if (!html.includes('data-open-all') || !html.includes('data-close-all')) throw new Error('Disclosure controls missing');
   if (!html.includes('investment-concept-' + lang + '.webp')) throw new Error('Localized investment artwork missing');
-  if (html.includes('data-i18n="heroEyebrow"')) throw new Error('Removed hero eyebrow is still public');
+  if (html.includes('data-i18n="heroEyebrow"')) throw new Error('Old hero eyebrow is still public');
+  if ((html.match(/<p class="hero-kicker">WE ARE THE FUTURE<\/p>/g) || []).length !== 1) throw new Error('Expected one hero brand statement');
+  if (html.indexOf('class="hero-kicker"') > html.indexOf('class="hero-wordmark"')) throw new Error('Brand statement must precede the wordmark');
   if ((html.match(/class="technology-partner"/g) || []).length !== 1) throw new Error('Expected exactly one technology partner block');
   const technology = html.split('<details id="technologie">')[1].split('</details>')[0];
   if (technology.indexOf('class="technology-partner"') < technology.indexOf('data-i18n="detail4Copy2"')) throw new Error('Partner must follow the equipment description');

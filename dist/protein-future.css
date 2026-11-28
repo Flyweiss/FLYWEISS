@@ -123,3 +123,7 @@
 .technology-partner h3 a:hover{text-decoration:underline;text-underline-offset:4px}
 @media(max-width:850px){.technology-partner{grid-template-columns:minmax(0,1fr);gap:22px;padding:22px}.technology-partner-logo{width:228px;max-width:100%}}
 @media(max-width:520px){.technology-partner{padding:18px;gap:20px}.technology-partner h3{font-size:20px}}
+
+/* Brand statement above the main wordmark. */
+.protein-future .hero-kicker{margin:0 0 22px;color:#d3e79b;font-size:clamp(15px,1.7vw,21px);font-weight:700;line-height:1.4;letter-spacing:.18em;text-transform:uppercase}
+@media(max-width:560px){.protein-future .hero-kicker{font-size:clamp(14px,4vw,18px);letter-spacing:.15em;margin-bottom:20px}}
