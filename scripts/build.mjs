@@ -24,7 +24,7 @@ await mkdir(resolve(dist, 'assets'), {recursive:true});
 const assetNames = [
   'factory-hero.webp','factory-hero-mobile.webp','planned-larvae.svg','planned-frass.svg',
   'flyweiss-logo-white.svg','favicon.svg','favicon.png','favicon.ico','apple-touch-icon.png',
-  'flyweiss-logo-transparent.webp','investment-concept-de.webp','investment-concept-en.webp'
+  'reploid-logo.svg','flyweiss-logo-transparent.webp','investment-concept-de.webp','investment-concept-en.webp'
 ];
 for (const name of assetNames) await cp(resolve(root,'src/assets',name),resolve(dist,'assets',name));
 await cp(resolve(root, 'src/styles.css'), resolve(dist, 'styles.css'));

@@ -10,7 +10,9 @@ async (page) => {
   ensure(await page.locator('.accordion details[open]').count()===0,'Disclosures should start collapsed');
   ensure((await page.locator('.bank-investment-figure img').getAttribute('src')).includes('investment-concept-'+lang+'.webp'),'Wrong localized artwork');
   ensure((await page.locator('.bank-visual-caption').innerText()).includes(lang==='de'?'keine Renditedaten':'not return data'),'Chart qualification missing');
-  ensure(!(await page.locator('body').innerText()).toLowerCase().includes('reploid'),'Manufacturer name remains public');
+  ensure(await page.locator('#technologie .technology-partner').count()===1,'Expected one technology partner block');
+  ensure((await page.locator('#technology-partner-title').textContent()).includes('REPLOID Group AG'),'Technology partner missing');
+  ensure(await page.locator('.hero .eyebrow').count()===0,'Removed hero eyebrow remains');
   ensure((await page.locator('#technologie .accordion-body').textContent()).includes(lang==='de'?'9 Millionen':'9 million'),'Machinery copy missing');
   for(const width of [320,390,560,768,1024,1440,1920]){
    await page.setViewportSize({width,height:width<=560?844:1000});

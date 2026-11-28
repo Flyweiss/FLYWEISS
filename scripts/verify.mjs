@@ -56,7 +56,15 @@ for (const lang of ['de','en']) {
   if ((html.match(/<details\b/g) || []).length !== 7) throw new Error('Seven information disclosures are required');
   if (!html.includes('data-open-all') || !html.includes('data-close-all')) throw new Error('Disclosure controls missing');
   if (!html.includes('investment-concept-' + lang + '.webp')) throw new Error('Localized investment artwork missing');
-  if (/Reploid|REPLOID/.test(html)) throw new Error('Removed manufacturer name is public');
+  if (html.includes('data-i18n="heroEyebrow"')) throw new Error('Removed hero eyebrow is still public');
+  if ((html.match(/class="technology-partner"/g) || []).length !== 1) throw new Error('Expected exactly one technology partner block');
+  const technology = html.split('<details id="technologie">')[1].split('</details>')[0];
+  if (technology.indexOf('class="technology-partner"') < technology.indexOf('data-i18n="detail4Copy2"')) throw new Error('Partner must follow the equipment description');
+  for (const key of ['partnerTitle','partnerCopy1','partnerCopy2','partnerCopy3']) {
+    if (!technology.includes(content[lang][key])) throw new Error('Partner copy missing: ' + lang + '/' + key);
+  }
+  if ((technology.match(/href="https:\/\/www\.reploid\.eu\/" target="_blank" rel="noopener noreferrer"/g) || []).length !== 2) throw new Error('Partner logo and title links must open safely in a new tab');
+  if (!technology.includes('src="/assets/reploid-logo.svg"')) throw new Error('Official partner logo missing');
   if (!html.includes(content[lang].bankCaptionCopy)) throw new Error('Symbolic investment graphic qualification missing');
   if (!html.includes('lang="' + lang + '"') || !html.includes(content[lang].homeCopy)) throw new Error('Language not prerendered');
   if (!html.includes('mailto:office@flyweiss.com')) throw new Error('Office email missing');
@@ -101,5 +109,5 @@ async function auditPublicFiles(directory) {
 }
 await auditPublicFiles(resolve(root,'dist'));
 const js = await readFile(resolve(root,'dist/app.js'),'utf8');
-if (/WBPEF|Western Balkans Private Equity|office@wbpe|googletagmanager|__CONTENT__|flyweiss@icloud\.com|reploid|legalPreview|privacyPending|\bDRAFT\b|ENTWURF/i.test(js)) throw new Error('Outdated content or unresolved script');
+if (/WBPEF|Western Balkans Private Equity|office@wbpe|googletagmanager|__CONTENT__|flyweiss@icloud\.com|legalPreview|privacyPending|\bDRAFT\b|ENTWURF/i.test(js)) throw new Error('Outdated content or unresolved script');
 console.log('Verified client copy, ' + Object.keys(content.de).length + ' translations per language, DE/EN routes, legal pages, public assets, contact form and office email.');

@@ -102,7 +102,6 @@
  .protein-future .hero-inner{padding:54px 0 85px}
  .protein-future .hero .hero-wordmark{font-size:clamp(44px,12.4vw,65px);letter-spacing:-.075em}
  .protein-future .hero p.lead{font-size:15px;line-height:1.72}
- .protein-future .hero .eyebrow{font-size:10px;margin-bottom:22px}
  .protein-future .hero-subline{font-size:17px;margin:14px 0 18px}
  .protein-future .hero-tagline{font-size:27px;line-height:1.23;margin-bottom:18px}
  .protein-future .hero .buttons{display:flex;flex-direction:column;align-items:stretch}
@@ -113,3 +112,14 @@
  .protein-future .summary-title{overflow-wrap:anywhere}
  .protein-future .all-controls{flex-wrap:wrap}
 }
+
+/* Official technology partner, shown once within the technology disclosure. */
+.technology-partner{display:grid;grid-template-columns:200px minmax(0,1fr);gap:28px;align-items:start;margin-top:26px;padding:26px;background:#f5f8f0;border:1px solid #d8e1d0;border-radius:4px}
+.technology-partner-logo{display:block;background:#fff;padding:18px 14px;border-radius:3px}
+.technology-partner-logo img{display:block;width:100%;height:auto}
+.technology-partner-copy{min-width:0}
+.technology-partner h3{margin:0 0 15px;color:#162c20;font-size:21px;line-height:1.3;letter-spacing:-.02em}
+.technology-partner h3 a{text-decoration:none;color:inherit}
+.technology-partner h3 a:hover{text-decoration:underline;text-underline-offset:4px}
+@media(max-width:850px){.technology-partner{grid-template-columns:minmax(0,1fr);gap:22px;padding:22px}.technology-partner-logo{width:228px;max-width:100%}}
+@media(max-width:520px){.technology-partner{padding:18px;gap:20px}.technology-partner h3{font-size:20px}}

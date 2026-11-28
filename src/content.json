@@ -48,7 +48,6 @@
     "navHome": "Startseite",
     "navBenefits": "Vorteile",
     "navDetails": "Mehr erfahren",
-    "heroEyebrow": "PROTEIN FUTURE",
     "heroTagline": "Die Zukunft braucht Protein. Seien Sie dabei.",
     "homeCopy": "FLYWEISS steht für eine unternehmerische Perspektive in einem wachsenden Proteinmarkt. Mit für zehn Jahre gesicherten Abnehmer- und Zulieferstrukturen, technischer Kompetenz und der Möglichkeit einer direkten Beteiligung präsentieren wir ein Projekt mit klarer Zukunftsausrichtung.",
     "heroPrimary": "Beteiligung anfragen ↗",
@@ -100,7 +99,7 @@
     "detailSub3": "Biologische Effizienz trifft industrielle Abläufe",
     "detail3Copy1": "Im Mittelpunkt stehen Larven der Schwarzen Soldatenfliege mit einem kurzen Entwicklungszyklus und einer vielseitig nutzbaren Biomasse.",
     "detail3Copy2": "Aufzucht, Hygiene, Qualitätskontrolle, Verarbeitung und Logistik werden als aufeinander abgestimmte Produktionsprozesse organisiert.",
-    "detailTitle4": "Maschinen & Technologie",
+    "detailTitle4": "Technologie & Produktion",
     "detailSub4": "Automatisierte Produktion und klare Verantwortlichkeiten",
     "detail4Copy1": "Für das Projekt sind moderne Produktionsmaschinen im Umfang von rund 9 Millionen Euro vorgesehen. Die Bereitstellung und Installation übernimmt der Maschinenpartner. Gemäß Projektvereinbarung bleiben die Maschinen in seinem Eigentum und sind durch Versicherungs- und Garantievereinbarungen abgesichert.",
     "detail4Copy2": "FLYWEISS übernimmt die Einbindung in die betriebliche Infrastruktur sowie die laufende operative Organisation.",
@@ -117,7 +116,12 @@
     "detail7Copy1": "FLYWEISS bietet Kapitalpartnern die Möglichkeit einer direkten prozentualen Beteiligung am Unternehmen. Die Beteiligungsquote, Einlage, Mitwirkungsrechte und etwaige Ausschüttungsbedingungen vereinbaren wir individuell.",
     "detail7Copy2": "Für das Vorhaben wird nach aktueller Projektplanung eine Förderung von rund 60 % der förderfähigen Investitionskosten angestrebt. Die tatsächliche Förderfähigkeit und Bewilligung stehen unter dem Vorbehalt der zuständigen Stellen. Details zu Projekt, Beteiligung und Finanzierungsstruktur stellen wir im vertraulichen Investorengespräch vor.",
     "detail6Note": "Die Verwendbarkeit richtet sich nach Verarbeitung, Qualität und den jeweiligen rechtlichen Voraussetzungen. Die technische und wirtschaftliche Machbarkeit von reinem Kollagen aus der eingesetzten Larvenart ist vor einer Produktzusage zu belegen. Kosmetik- und Klebstoffanwendungen sind Entwicklungspotenzial, keine bestehende Produktion oder eigenen Abnahmeverträge.",
-    "frassCopy": "Insektenfrass ist als zweites Erzeugnis im Produktionskonzept vorgesehen. Seine spätere Verwendung richtet sich nach den jeweiligen Qualitäts-, Aufbereitungs- und rechtlichen Anforderungen."
+    "frassCopy": "Insektenfrass ist als zweites Erzeugnis im Produktionskonzept vorgesehen. Seine spätere Verwendung richtet sich nach den jeweiligen Qualitäts-, Aufbereitungs- und rechtlichen Anforderungen.",
+    "partnerTitle": "REPLOID Group AG – Unser Technologiepartner",
+    "partnerCopy1": "FLYWEISS setzt bei der Realisierung seines industriellen Produktionskonzepts auf moderne Anlagentechnologie der REPLOID Group AG aus Österreich.",
+    "partnerCopy2": "Die Zusammenarbeit umfasst moderne Produktionsanlagen, automatisierte Prozesse und integrierte Fördertechnik für die industrielle Insektenzucht und -verarbeitung.",
+    "partnerCopy3": "Gemeinsam schaffen wir die technologischen Voraussetzungen für eine effiziente, skalierbare und zukunftsorientierte Produktion nachhaltiger Insektenproteine.",
+    "partnerLinkLabel": "REPLOID Group AG – offizielle Website (öffnet in einem neuen Tab)"
   },
   "en": {
     "title": "PROTEIN FUTURE | FLYWEISS – Shape the future",
@@ -168,7 +172,6 @@
     "navHome": "Home",
     "navBenefits": "Benefits",
     "navDetails": "Explore",
-    "heroEyebrow": "PROTEIN FUTURE",
     "heroTagline": "The future needs protein. Be part of it.",
     "homeCopy": "A growing market. Ten-year supply and offtake agreements. An opportunity to become a direct shareholder in FLYWEISS. Discover a business opportunity in the protein supply of tomorrow.",
     "heroPrimary": "Enquire about equity ↗",
@@ -220,7 +223,7 @@
     "detailSub3": "Biological efficiency meets industrial processes",
     "detail3Copy1": "The production concept focuses on black soldier fly larvae, with a short biological development cycle and versatile biomass.",
     "detail3Copy2": "Rearing, hygiene, quality assurance, processing and logistics are designed as an integrated industrial process.",
-    "detailTitle4": "Machinery & technology",
+    "detailTitle4": "Technology & Production",
     "detailSub4": "Automated production and clear responsibilities",
     "detail4Copy1": "Modern production machinery with a value of approximately EUR 9 million is planned for the project. The specialist machinery partner provides and installs the machines. Under the project arrangements, the machines remain the partner’s property and are covered by insurance and warranty agreements.",
     "detail4Copy2": "FLYWEISS is responsible for integrating the machines into the wider technical infrastructure and organising ongoing operations.",
@@ -237,6 +240,11 @@
     "detail7Copy1": "FLYWEISS offers capital partners the possibility of a direct percentage equity stake in the company. The percentage, investment amount, governance rights and any distribution terms are agreed individually.",
     "detail7Copy2": "Based on the current project plan, funding of approximately 60% of eligible investment costs is being targeted. Eligibility and approval remain subject to the relevant authorities.We share details of the project, investment structures and financing confidentially with prospective investors.",
     "detail6Note": "Applications depend on processing, quality and applicable approvals. The technical and commercial feasibility of obtaining pure collagen from the selected larvae must be verified before a product commitment. Cosmetic and adhesive applications are development potential, not existing production or separate offtake agreements.",
-    "frassCopy": "Insect frass is planned as a second product from the production process. Its subsequent use will depend on the relevant quality, processing and legal requirements."
+    "frassCopy": "Insect frass is planned as a second product from the production process. Its subsequent use will depend on the relevant quality, processing and legal requirements.",
+    "partnerTitle": "REPLOID Group AG – Our Technology Partner",
+    "partnerCopy1": "FLYWEISS relies on modern industrial technology from REPLOID Group AG in Austria for the implementation of its production concept.",
+    "partnerCopy2": "The cooperation includes modern production equipment, automated processes and integrated conveyor systems for industrial insect farming and processing.",
+    "partnerCopy3": "Together, we are establishing the technological foundation for efficient, scalable and future-oriented sustainable insect protein production.",
+    "partnerLinkLabel": "REPLOID Group AG – official website (opens in a new tab)"
   }
 }
