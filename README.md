@@ -2,6 +2,12 @@
 
 Dvojezični statički sajt na Shipveli, na `https://www.flyweiss.com/`. Adresa bez www preusmerava na isti sajt uz očuvanje putanje i query parametara. Indeksiranje omogućeno: 30.11.2026.
 
+## Lokalni redizajn — 01.12.2026.
+
+Grana `design/reploid-inspired` sadrži neobjavljen redizajn prema vizuelnoj referenci `https://www.reploid.eu/`: bela navigacija, zaobljena glavna fotografija, preklopljene kartice sa linkovima, svetlozelene površine i prostraniji sadržaj. Sačuvani su postojeći DE/EN tekstovi, slike, kontakt funkcionalnost i SEO konfiguracija. `src/protein-future.css` je zamenjen koherentnim responzivnim stilom; `src/index.html` dobija tri linka ka postojećim informacijama.
+
+Lokalni pregled: `PORT=4180 npm run dev`, nakon `npm run build`. Prošli su build/check, 14 DE/EN prikaza na širinama 320–1920 px, otvaranje sekcija, mobilni meni, jezička promena uz očuvanje unosa, 16 prikaza pravnih stranica, rad pravnih stranica bez JavaScript-a i simulacije forme bez stvarnih poruka. Snimci i lokalne QA skripte su u `output/playwright/redesign-*`. Ova verzija nije pushovana niti objavljena; javna verzija ostaje SEO izdanje `c714810`.
+
 ## Pokretanje i objava
 
 Potreban je Node.js 20 ili noviji. Sajt nema dodatne pakete ili serverski runtime.
