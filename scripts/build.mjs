@@ -22,6 +22,7 @@ const render = (source, lang) => source.replace(/\{\{(\w+)\}\}/g, (_, key) => {
 await rm(dist, {recursive:true,force:true});
 await mkdir(resolve(dist, 'assets'), {recursive:true});
 const assetNames = [
+  'protein-ingredient-concept.webp','protein-ingredient-concept-small.webp','circular-growth-concept.webp','circular-growth-concept-small.webp',
   'factory-hero.webp','factory-hero-mobile.webp','planned-larvae.svg','planned-frass.svg',
   'flyweiss-logo-white.svg','favicon.svg','favicon.png','favicon.ico','apple-touch-icon.png',
   'reploid-logo.svg','flyweiss-logo-transparent.webp','investment-concept-de.webp','investment-concept-en.webp'

@@ -121,7 +121,14 @@
     "partnerCopy1": "FLYWEISS setzt bei der Realisierung seines industriellen Produktionskonzepts auf moderne Anlagentechnologie der REPLOID Group AG aus Österreich.",
     "partnerCopy2": "Die Zusammenarbeit umfasst moderne Produktionsanlagen, automatisierte Prozesse und integrierte Fördertechnik für die industrielle Insektenzucht und -verarbeitung.",
     "partnerCopy3": "Gemeinsam schaffen wir die technologischen Voraussetzungen für eine effiziente, skalierbare und zukunftsorientierte Produktion nachhaltiger Insektenproteine.",
-    "partnerLinkLabel": "REPLOID Group AG – offizielle Website (öffnet in einem neuen Tab)"
+    "partnerLinkLabel": "REPLOID Group AG – offizielle Website (öffnet in einem neuen Tab)",
+    "proteinVisualTitle": "Neue Perspektiven für Protein.",
+    "proteinVisualCopy": "Alternative Proteinrohstoffe für die Futtermittel von morgen.",
+    "proteinVisualAlt": "KI-Konzeptbild: goldenes Proteinmehl in einer Keramikschale mit einer Holzschaufel.",
+    "circularVisualTitle": "Ressourcen weiterdenken.",
+    "circularVisualCopy": "Insektenfrass als geplanter zweiter Produktstrom – mit Potenzial für weitere Wertschöpfung.",
+    "circularVisualAlt": "KI-Konzeptbild: Hände halten Erde mit einer jungen grünen Pflanze.",
+    "generatedVisualNote": "KI-generierte Symbolbilder."
   },
   "en": {
     "title": "PROTEIN FUTURE | FLYWEISS – Shape the future",
@@ -245,6 +252,13 @@
     "partnerCopy1": "FLYWEISS relies on modern industrial technology from REPLOID Group AG in Austria for the implementation of its production concept.",
     "partnerCopy2": "The cooperation includes modern production equipment, automated processes and integrated conveyor systems for industrial insect farming and processing.",
     "partnerCopy3": "Together, we are establishing the technological foundation for efficient, scalable and future-oriented sustainable insect protein production.",
-    "partnerLinkLabel": "REPLOID Group AG – official website (opens in a new tab)"
+    "partnerLinkLabel": "REPLOID Group AG – official website (opens in a new tab)",
+    "proteinVisualTitle": "New possibilities for protein.",
+    "proteinVisualCopy": "Alternative protein ingredients for the animal feed of tomorrow.",
+    "proteinVisualAlt": "AI concept image: golden protein meal in a ceramic bowl beside a wooden scoop.",
+    "circularVisualTitle": "Rethinking resources.",
+    "circularVisualCopy": "Insect frass as a planned second product stream, with potential for further value creation.",
+    "circularVisualAlt": "AI concept image: hands holding soil with a young green seedling.",
+    "generatedVisualNote": "AI-generated illustrative images."
   }
 }
