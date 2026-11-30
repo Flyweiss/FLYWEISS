@@ -1,6 +1,6 @@
 # FLYWEISS — website
 
-Dvojezični statički sajt na Shipveli, na `https://www.flyweiss.com/`. Adresa bez www preusmerava na isti sajt uz očuvanje putanje i query parametara. Aktuelna predaja: 02.11.2026.
+Dvojezični statički sajt na Shipveli, na `https://www.flyweiss.com/`. Adresa bez www preusmerava na isti sajt uz očuvanje putanje i query parametara. Indeksiranje omogućeno: 30.11.2026.
 
 ## Pokretanje i objava
 
@@ -43,7 +43,7 @@ Po zahtevu od 28.11.2026, REPLOID Group AG je naveden jednom kao tehnološki par
 
 Planirane mašine vrednosti oko 9 miliona evra i odgovornosti partnera preneti su iz klijentske predaje. Podrška oko 60% prihvatljivih investicionih troškova ostaje cilj uz uslov podobnosti i odobrenja. Mrežna nezavisnost je cilj energetskog planiranja. Kozmetičke, kolagenske i lepljive primene su razvojni potencijal; tehnička/komercijalna provera i uslovi primene ostaju vidljivi. Tehnička provera sajta ne potvrđuje originalne ugovore, vlasništvo, osiguranje ili status podsticaja.
 
-Korisnik je 03.11.2026. potvrdio da je pravnik odobrio ovu pripremljenu DE/EN verziju sa Shipvela/AWS i Web3Forms izmenama. Potvrdio je i prijem poruka na `office@flyweiss.com` i odredište postojeće Web3Forms forme. Time je ispunjen njegov uslov za ranije traženi push na main i live objavu. Ove dve potvrde potiču od korisnika; tehnička provera nije uključivala slanje stvarnih poruka. DNS, hosting i pravila indeksiranja se ne menjaju.
+Korisnik je 03.11.2026. potvrdio da je pravnik odobrio ovu pripremljenu DE/EN verziju sa Shipvela/AWS i Web3Forms izmenama. Potvrdio je i prijem poruka na `office@flyweiss.com` i odredište postojeće Web3Forms forme. Time je ispunjen njegov uslov za ranije traženi push na main i live objavu. Ove dve potvrde potiču od korisnika; tehnička provera nije uključivala slanje stvarnih poruka. DNS i hosting ostaju nepromenjeni. Ranija zabrana indeksiranja uklonjena je po izričitom zahtevu od 30.11.2026.
 
 ## Grafikoni i slike
 
@@ -59,7 +59,7 @@ Javna adresa je `office@flyweiss.com`, sa mailto linkom i kopiranjem. Ranije aut
 
 Uspeh forme zahteva uspešan HTTP odgovor i `success: true`. Odbijanje, HTTP 500/429, mrežna greška i timeout čuvaju unos. Kontrole su zaključane tokom slanja; nema automatskog ponavljanja. Promena jezika čuva otvorene sekcije i unos forme. Clipboard greška prikazuje uputstvo za ručno kopiranje.
 
-Pripremljene kanonske rute su `/impressum/`, `/datenschutz/`, `/en/legal-notice/` i `/en/privacy/`. Ranije nemačke rute `/de/impressum/` i `/de/datenschutz/` ostaju kao identične kopije sa kanonskim adresama bez `/de/`. Footer i link privatnosti uz formu prate jezik, a pravne stranice menjaju jezik uz zadržavanje iste vrste dokumenta. Sadrže dostavljene registarske podatke, bez javnih internih napomena ili oznaka nacrta. `noindex, nofollow` i robots `Disallow: /` ostaju aktivni.
+Pripremljene kanonske rute su `/impressum/`, `/datenschutz/`, `/en/legal-notice/` i `/en/privacy/`. Ranije nemačke rute `/de/impressum/` i `/de/datenschutz/` ostaju kao identične kopije sa kanonskim adresama bez `/de/`. Footer i link privatnosti uz formu prate jezik, a pravne stranice menjaju jezik uz zadržavanje iste vrste dokumenta. Sadrže dostavljene registarske podatke, bez javnih internih napomena ili oznaka nacrta. Od 30.11.2026. sve javne stranice imaju `index, follow`, a robots.txt dozvoljava pristup svim robotima i navodi `https://www.flyweiss.com/sitemap.xml`. Sitemap sadrži šest kanonskih DE/EN stranica; stare alias adrese nisu uključene. Canonical i uzajamne hreflang oznake (de, en, x-default) proveravaju se kroz `npm run check`.
 
 Tehnička provera 03.11.2026: `www.flyweiss.com` pokazuje na AWS CloudFront; HTTP zaglavlja i postojeći Shipvela projekat potvrđuju AWS Amplify hosting u `eu-central-1`. World4You je potvrđen za nameservere; to nije dokaz da se sadržaj sajta hostuje kod World4You. MX je `mail.flyweiss.com`, sa A zapisom `81.19.149.80`. To potvrđuje DNS za poštu, ali ne i postojanje/prijem konkretnog sandučeta.
 

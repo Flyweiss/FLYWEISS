@@ -39,7 +39,7 @@ async function verifyPage(path) {
     for (const candidate of match[1].split(',')) await access(resolve(root,'dist',candidate.trim().split(/\s+/)[0].slice(1)));
   }
   for (const match of html.matchAll(/href="#([^"]+)"/g)) if (!html.includes('id="' + match[1] + '"')) throw new Error('Broken anchor: ' + path + '#' + match[1]);
-  if (!html.includes('content="noindex, nofollow"')) throw new Error('Indexing protection missing: ' + path);
+  if (!html.includes('content="index, follow"') || /noindex|nofollow/i.test(html)) throw new Error('Page must allow indexing: ' + path);
   if (html.includes('flyweiss@icloud.com') || html.includes('formPrivacy')) throw new Error('Outdated contact information: ' + path);
   if (/ENTWURF|\bDRAFT\b|Interne Einbau|Freigabeliste|legalPreview|privacyPending|vor dem öffentlichen Start|before public launch/i.test(html)) throw new Error('Internal legal review note is public: ' + path);
   return html;
@@ -113,3 +113,36 @@ await auditPublicFiles(resolve(root,'dist'));
 const js = await readFile(resolve(root,'dist/app.js'),'utf8');
 if (/WBPEF|Western Balkans Private Equity|office@wbpe|googletagmanager|__CONTENT__|flyweiss@icloud\.com|legalPreview|privacyPending|\bDRAFT\b|ENTWURF/i.test(js)) throw new Error('Outdated content or unresolved script');
 console.log('Verified client copy, ' + Object.keys(content.de).length + ' translations per language, DE/EN routes, legal pages, public assets, contact form and office email.');
+
+// Search eligibility must remain enabled for every canonical language pair.
+const origin = 'https://www.flyweiss.com';
+const pairs = [['/', '/en/'], ['/impressum/', '/en/legal-notice/'], ['/datenschutz/', '/en/privacy/']];
+const sitemap = await readFile(resolve(root, 'dist/sitemap.xml'), 'utf8');
+const locations = [...sitemap.matchAll(/<loc>([^<]+)<\/loc>/g)].map(match => match[1]).sort();
+if (JSON.stringify(locations) !== JSON.stringify(pairs.flat().map(path => origin + path).sort())) throw new Error('Sitemap must contain exactly the six canonical public pages');
+const robots = await readFile(resolve(root, 'dist/robots.txt'), 'utf8');
+if (!robots.includes('User-agent: *\nAllow: /') || /^Disallow:\s*\//m.test(robots) || !robots.includes('Sitemap: ' + origin + '/sitemap.xml')) throw new Error('Robots must allow crawling and declare sitemap');
+const titles = new Set();
+const descriptions = new Set();
+for (const pair of pairs) {
+  for (const [index, path] of pair.entries()) {
+    const html = await verifyPage(path.slice(1) + 'index.html');
+    for (const tag of [
+      '<html lang="' + (index ? 'en' : 'de') + '">',
+      '<link rel="canonical" href="' + origin + path + '">',
+      ...['de', 'en', 'x-default'].map((lang, i) => '<link rel="alternate" hreflang="' + lang + '" href="' + origin + pair[i === 1 ? 1 : 0] + '">')
+    ]) if (!html.includes(tag)) throw new Error('Incorrect SEO tag on ' + path + ': ' + tag);
+    const title = html.match(/<title>([^<]+)<\/title>/)?.[1];
+    const description = html.match(/<meta name="description" content="([^"]+)">/)?.[1];
+    if (!title?.includes('FLYWEISS') || titles.has(title) || !description || descriptions.has(description)) throw new Error('Missing or duplicate SEO metadata: ' + path);
+    titles.add(title); descriptions.add(description);
+    if ((html.match(/<h1\b/g) || []).length !== 1) throw new Error('Expected one primary heading: ' + path);
+  }
+}
+for (const route of ['investment-policy', 'contact-us']) {
+  const html = await readFile(resolve(root, 'dist', route, 'index.html'), 'utf8');
+  const anchor = html.match(/url=\/#([^"]+)/)?.[1];
+  const home = await readFile(resolve(root, 'dist/index.html'), 'utf8');
+  if (!anchor || !home.includes('id="' + anchor + '"') || /noindex|nofollow/.test(html)) throw new Error('Invalid legacy redirect: ' + route);
+}
+console.log('Verified crawl permissions, sitemap coverage, canonical/hreflang pairs, unique metadata, headings and legacy redirects.');

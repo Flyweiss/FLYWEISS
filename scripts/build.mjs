@@ -95,11 +95,11 @@ for (const lang of ['de','en']) {
     }
   }
 }
-for (const [route,anchor] of [['investment-policy','investoren'],['contact-us','kontakt']]) {
+for (const [route,anchor] of [['investment-policy','investition'],['contact-us','kontakt']]) {
   await mkdir(resolve(dist, route), {recursive:true});
-  await writeFile(resolve(dist, route, 'index.html'),'<!doctype html><html lang="de"><head><meta charset="utf-8"><meta name="robots" content="noindex"><meta http-equiv="refresh" content="0;url=/#' + anchor + '"><title>FLYWEISS</title></head><body><a href="/#' + anchor + '">FLYWEISS</a></body></html>');
+  await writeFile(resolve(dist, route, 'index.html'),'<!doctype html><html lang="de"><head><meta charset="utf-8"><link rel="canonical" href="https://www.flyweiss.com/"><meta http-equiv="refresh" content="0;url=/#' + anchor + '"><title>FLYWEISS</title></head><body><a href="/#' + anchor + '">FLYWEISS</a></body></html>');
 }
-await writeFile(resolve(dist,'robots.txt'),'User-agent: *\nDisallow: /\n');
+await writeFile(resolve(dist,'robots.txt'),'User-agent: *\nAllow: /\n\nSitemap: https://www.flyweiss.com/sitemap.xml\n');
 const urls = ['', 'en/', 'impressum/', 'datenschutz/', 'en/legal-notice/', 'en/privacy/'];
 await writeFile(resolve(dist,'sitemap.xml'),'<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + urls.map(path=>'<url><loc>' + origin + '/' + path + '</loc></url>').join('\n') + '\n</urlset>\n');
 console.log('Built FLYWEISS: client factory design, DE/EN content, contact form, legal pages and public assets only.');
