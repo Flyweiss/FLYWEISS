@@ -7,7 +7,9 @@ a{color:inherit}button{font:inherit}section[id],details[id]{scroll-margin-top:11
 .site-header{background:#fff;color:var(--ink);border:0;box-shadow:0 1px 0 #2136380b}
 .header-inner{height:100px;gap:32px}
 .brand img{width:216px;height:auto;filter:none}
-.site-header .brand img{filter:brightness(0) saturate(100%) opacity(.86)}
+/* A quiet, solid backdrop keeps the original logo and small tagline crisp. */
+.site-header .brand{padding:9px 12px;background:var(--forest);border-radius:10px}
+.site-header .brand img{display:block;filter:none}
 .desktop-nav{gap:30px;font-size:14px;font-weight:600}
 .desktop-nav a:hover,.desktop-nav a[aria-current=location]{color:var(--green);text-decoration-thickness:2px}
 .header-controls{gap:20px}.language-switch{font-size:12px;gap:2px}.language-switch a{border-radius:5px;min-height:38px}
