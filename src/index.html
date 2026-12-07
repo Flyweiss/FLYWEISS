@@ -42,11 +42,14 @@
 </header>
 <main id="main">
   <section class="hero" id="start">
-    <picture class="hero-media">
-      <source media="(max-width: 600px)" srcset="/assets/factory-hero-mobile.webp">
-      <img alt="{{facilityAlt}}" fetchpriority="high" loading="eager" src="/assets/factory-hero.webp" data-i18n-alt="facilityAlt" width="1672" height="941">
-    </picture>
-    <div class="hero-shade"></div>
+    <figure class="hero-media">
+      <picture>
+        <source media="(max-width: 767px)" srcset="/assets/factory-hero-mobile.webp">
+        <img alt="{{facilityAlt}}" fetchpriority="high" loading="eager" src="/assets/factory-hero.webp" data-i18n-alt="facilityAlt" width="1672" height="941">
+      </picture>
+      <figcaption class="hero-caption" data-i18n="facilityCaption">{{facilityCaption}}</figcaption>
+    </figure>
+    <div class="hero-shade" aria-hidden="true"></div>
     <div class="wrap hero-inner">
       <div class="hero-copy">
         <p class="hero-kicker">WE ARE THE FUTURE</p>
