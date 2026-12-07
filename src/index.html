@@ -47,7 +47,8 @@
         <source media="(max-width: 767px)" srcset="/assets/factory-hero-mobile.webp">
         <img alt="{{facilityAlt}}" fetchpriority="high" loading="eager" src="/assets/factory-hero.webp" data-i18n-alt="facilityAlt" width="1672" height="941">
       </picture>
-      <figcaption class="hero-caption" data-i18n="facilityCaption">{{facilityCaption}}</figcaption>
+      <video class="hero-video" data-src="/assets/factory-hero-motion.mp4" muted playsinline preload="none" aria-hidden="true"></video>
+      <figcaption class="visual-disclosure" data-i18n="facilityCaption">{{facilityCaption}}</figcaption>
     </figure>
     <div class="hero-shade" aria-hidden="true"></div>
     <div class="wrap hero-inner">
@@ -113,7 +114,10 @@
       </div>
       <div class="visual-stories">
         <article class="visual-story">
-          <img src="/assets/protein-ingredient-concept.webp" srcset="/assets/protein-ingredient-concept-small.webp 640w, /assets/protein-ingredient-concept.webp 1200w" sizes="(max-width: 600px) calc(100vw - 40px), (max-width: 1250px) calc((100vw - 80px) / 2), 571px" width="1200" height="800" loading="lazy" decoding="async" alt="{{proteinVisualAlt}}" data-i18n-alt="proteinVisualAlt">
+          <div class="visual-story-media">
+            <img src="/assets/protein-ingredient-concept.webp" srcset="/assets/protein-ingredient-concept-small.webp 640w, /assets/protein-ingredient-concept.webp 1200w" sizes="(max-width: 600px) calc(100vw - 40px), (max-width: 1250px) calc((100vw - 80px) / 2), 571px" width="1200" height="800" loading="lazy" decoding="async" alt="{{proteinVisualAlt}}" data-i18n-alt="proteinVisualAlt">
+            <span class="visual-disclosure" data-i18n="generatedVisualNote">{{generatedVisualNote}}</span>
+          </div>
           <div class="visual-story-copy">
             <h3 data-i18n="proteinVisualTitle">{{proteinVisualTitle}}</h3>
             <p data-i18n="proteinVisualCopy">{{proteinVisualCopy}}</p>
@@ -121,7 +125,10 @@
           </div>
         </article>
         <article class="visual-story">
-          <img src="/assets/circular-growth-concept.webp" srcset="/assets/circular-growth-concept-small.webp 640w, /assets/circular-growth-concept.webp 1200w" sizes="(max-width: 600px) calc(100vw - 40px), (max-width: 1250px) calc((100vw - 80px) / 2), 571px" width="1200" height="800" loading="lazy" decoding="async" alt="{{circularVisualAlt}}" data-i18n-alt="circularVisualAlt">
+          <div class="visual-story-media">
+            <img src="/assets/circular-growth-concept.webp" srcset="/assets/circular-growth-concept-small.webp 640w, /assets/circular-growth-concept.webp 1200w" sizes="(max-width: 600px) calc(100vw - 40px), (max-width: 1250px) calc((100vw - 80px) / 2), 571px" width="1200" height="800" loading="lazy" decoding="async" alt="{{circularVisualAlt}}" data-i18n-alt="circularVisualAlt">
+            <span class="visual-disclosure" data-i18n="generatedVisualNote">{{generatedVisualNote}}</span>
+          </div>
           <div class="visual-story-copy">
             <h3 data-i18n="circularVisualTitle">{{circularVisualTitle}}</h3>
             <p data-i18n="circularVisualCopy">{{circularVisualCopy}}</p>
@@ -129,7 +136,6 @@
           </div>
         </article>
       </div>
-      <p class="visual-stories-note" data-i18n="generatedVisualNote">{{generatedVisualNote}}</p>
     </div>
   </section>
   <section class="market-section" id="markt">
@@ -175,7 +181,10 @@
         <a class="bank-visual-action" href="#kontakt" data-interest="investment" data-i18n="heroPrimary">{{heroPrimary}}</a>
       </div>
       <figure class="bank-investment-figure">
-        <img alt="{{bankAlt}}" decoding="async" height="1086" loading="lazy" src="{{bankImage}}" width="1448" data-i18n-src="bankImage" data-i18n-alt="bankAlt">
+        <div class="bank-visual-media">
+          <img alt="{{bankAlt}}" decoding="async" height="1086" loading="lazy" src="{{bankImage}}" width="1448" data-i18n-src="bankImage" data-i18n-alt="bankAlt">
+          <span class="visual-disclosure" data-i18n="bankAiNote">{{bankAiNote}}</span>
+        </div>
         <figcaption class="bank-visual-caption">
           <strong data-i18n="bankCaptionTitle">{{bankCaptionTitle}}</strong>
           <span data-i18n="bankCaptionCopy">{{bankCaptionCopy}}</span>

@@ -93,6 +93,24 @@ function updateNav() {
 }
 window.addEventListener('scroll', () => {if(!scrollTick) {scrollTick=true; requestAnimationFrame(updateNav);}}, {passive:true});
 updateNav();
+const heroVideo = document.querySelector('.hero-video');
+const heroImage = document.querySelector('.hero-media img');
+const heroMotion = matchMedia('(max-width: 767px) and (prefers-reduced-motion: no-preference)');
+function updateHeroMotion() {
+  if (!heroMotion.matches) {
+    heroVideo.pause();
+    heroVideo.classList.remove('is-playing');
+    return;
+  }
+  if (!heroImage.complete) return;
+  if (!heroVideo.getAttribute('src')) heroVideo.src = heroVideo.dataset.src;
+  heroVideo.play().catch(() => {});
+}
+heroVideo.addEventListener('playing', () => heroVideo.classList.toggle('is-playing', heroMotion.matches));
+heroVideo.addEventListener('error', () => heroVideo.classList.remove('is-playing'));
+heroImage.addEventListener('load', updateHeroMotion, {once:true});
+heroMotion.addEventListener('change', updateHeroMotion);
+updateHeroMotion();
 contactForm.addEventListener('submit', async event => {
   event.preventDefault();
   const form = event.currentTarget;

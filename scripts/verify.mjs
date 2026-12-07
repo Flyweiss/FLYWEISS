@@ -106,7 +106,7 @@ async function auditPublicFiles(directory) {
   for (const entry of await readdir(directory,{withFileTypes:true})) {
     const path = resolve(directory,entry.name);
     if (entry.isDirectory()) await auditPublicFiles(path);
-    else if (!/\.(html|css|js|webp|svg|png|ico|txt|xml)$/.test(entry.name)) throw new Error('Unexpected public file: ' + entry.name);
+    else if (entry.name !== 'factory-hero-motion.mp4' && !/\.(html|css|js|webp|svg|png|ico|txt|xml)$/.test(entry.name)) throw new Error('Unexpected public file: ' + entry.name);
   }
 }
 await auditPublicFiles(resolve(root,'dist'));

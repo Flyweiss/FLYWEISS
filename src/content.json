@@ -10,7 +10,7 @@
     "closeMenu": "Menü schließen",
     "navContact": "Beteiligung",
     "facilityAlt": "KI-Konzeptvisualisierung einer Produktionshalle mit Edelstahlbehältern, Förderlinie und technischem Bedienplatz",
-    "facilityCaption": "KI-Konzeptvisualisierung der Produktionsanlage",
+    "facilityCaption": "KI-generierte Konzeptvisualisierung der Produktionsanlage",
     "contactEyebrow": "BETEILIGUNG AN FLYWEISS",
     "contactTitle": "Werden Sie Teil der Protein-Zukunft.",
     "contactIntro": "Die nächste Generation der Proteinproduktion bietet Raum für unternehmerische Partnerschaften. Sprechen Sie mit uns über eine prozentuale Beteiligung an FLYWEISS und die Perspektiven des Projekts. Sie erreichen uns auch über das Kontaktformular.",
@@ -79,6 +79,7 @@
     "bankTitle": "Wachstum verstehen. Zukunft gestalten.",
     "bankCopy": "Ein klarer Blick auf den Proteinmarkt und die Chancen einer Beteiligung an FLYWEISS. Die Grafik veranschaulicht das Konzept – die tatsächliche Marktentwicklung ist gesondert durch die OECD/FAO-Prognose darüber belegt.",
     "bankImage": "/assets/investment-concept-de.webp",
+    "bankAiNote": "Symbolgrafik ohne Renditedaten",
     "bankAlt": "Symbolische FLYWEISS-Konzeptgrafik mit illustrativen Vergleichslinien für Protein Future, Edelmetalle, Aktien und Kryptowährungen. Keine Renditedaten oder Prognose.",
     "bankCaptionTitle": "Konzeptgrafik, keine Renditedaten.",
     "bankCaptionCopy": "Die Linien, Indexwerte und Marktabstände sind illustrative Designwerte und keine tatsächliche historische Wertentwicklung von FLYWEISS, Aktien, Krypto oder Edelmetallen. Die Grafik ist keine Rendite-, Sicherheits- oder Kursprognose. Die belegte Marktprognose steht im Abschnitt darüber.",
@@ -129,7 +130,7 @@
     "circularVisualTitle": "Ressourcen weiterdenken.",
     "circularVisualCopy": "Insektenfrass als geplanter zweiter Produktstrom – mit Potenzial für weitere Wertschöpfung.",
     "circularVisualAlt": "KI-Konzeptbild: Hände halten Erde mit einer jungen grünen Pflanze.",
-    "generatedVisualNote": "KI-generierte Symbolbilder."
+    "generatedVisualNote": "KI-generiertes Symbolbild"
   },
   "en": {
     "title": "PROTEIN FUTURE | FLYWEISS – Shape the future",
@@ -142,7 +143,7 @@
     "closeMenu": "Close menu",
     "navContact": "Equity",
     "facilityAlt": "AI concept visualisation of a production hall with stainless steel tanks, a conveyor and a technical control station",
-    "facilityCaption": "AI concept visualisation of the production facility",
+    "facilityCaption": "AI-generated concept visualisation of the production facility",
     "contactEyebrow": "BECOME A FLYWEISS SHAREHOLDER",
     "contactTitle": "Be part of the protein future.",
     "contactIntro": "A new generation of protein production creates opportunities for entrepreneurial partnerships. Contact us about a percentage ownership interest in FLYWEISS and learn about the project’s outlook.You can also reach us using the contact form.",
@@ -211,6 +212,7 @@
     "bankTitle": "Understand growth. Help shape the future.",
     "bankCopy": "A perspective on the protein market and opportunities to participate in FLYWEISS. This is a conceptual illustration; the cited OECD/FAO feed-protein outlook above provides the underlying market evidence.",
     "bankImage": "/assets/investment-concept-en.webp",
+    "bankAiNote": "Illustrative graphic · localised with AI",
     "bankAlt": "Symbolic FLYWEISS concept graphic with illustrative comparison lines for Protein Future, precious metals, equities and cryptocurrency. Not return data or a forecast.",
     "bankCaptionTitle": "Illustration only; not return data.",
     "bankCaptionCopy": "The lines, index values and differences are fictional design elements, not observed returns for FLYWEISS, equities, cryptocurrency or precious metals. They do not forecast returns, safety or prices. The sourced market outlook appears above.",
@@ -261,6 +263,6 @@
     "circularVisualTitle": "Rethinking resources.",
     "circularVisualCopy": "Insect frass as a planned second product stream, with potential for further value creation.",
     "circularVisualAlt": "AI concept image: hands holding soil with a young green seedling.",
-    "generatedVisualNote": "AI-generated illustrative images."
+    "generatedVisualNote": "AI-generated illustrative image"
   }
 }
