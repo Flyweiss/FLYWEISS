@@ -95,7 +95,7 @@ window.addEventListener('scroll', () => {if(!scrollTick) {scrollTick=true; reque
 updateNav();
 const heroVideo = document.querySelector('.hero-video');
 const heroImage = document.querySelector('.hero-media img');
-const heroMotion = matchMedia('(max-width: 767px) and (prefers-reduced-motion: no-preference)');
+const heroMotion = matchMedia('screen and (prefers-reduced-motion: no-preference)');
 function updateHeroMotion() {
   if (!heroMotion.matches) {
     heroVideo.pause();

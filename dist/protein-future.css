@@ -19,7 +19,7 @@ a{color:inherit}button{font:inherit}section[id],details[id]{scroll-margin-top:11
 .mobile-nav{background:#fff;border-top:1px solid var(--line)}.mobile-nav a{font-weight:600}.mobile-nav a:hover{color:var(--green)}
 .hero{margin:0 28px;min-height:660px;border-radius:24px;display:flex;align-items:center;isolation:isolate;background:#213638;overflow:hidden}
 .protein-future .hero-media,.protein-future .hero-shade{position:absolute;inset:0;height:auto;margin:0}
-.protein-future .hero-media img{width:100%;height:100%;max-width:none;object-fit:cover;object-position:60% 50%}
+.protein-future .hero-media :is(img,video){width:100%;height:100%;max-width:none;object-fit:cover;object-position:60% 50%}
 .hero-video{display:none}
 .visual-disclosure{position:absolute;z-index:2;top:12px;right:12px;max-width:calc(100% - 24px);padding:5px 9px;border-radius:5px;background:#213638f5;color:#fff;font-size:11px;line-height:1.4}
 .protein-future .hero-shade{background:linear-gradient(90deg,rgba(12,32,30,.92),rgba(12,32,30,.65) 45%,rgba(12,32,30,.12)),linear-gradient(0deg,rgba(12,32,30,.5),transparent 55%)}
@@ -84,13 +84,13 @@ a{color:inherit}button{font:inherit}section[id],details[id]{scroll-margin-top:11
 @media screen and (max-width:767px){
  .protein-future .hero{--hero-image-height:clamp(224px,75vw,405px);display:block;min-height:0}
  .protein-future .hero-media{position:relative;inset:auto;height:var(--hero-image-height)}
- .protein-future .hero-media img{object-position:64% center}
+ .protein-future .hero-media :is(img,video){object-position:64% center}
  .protein-future .hero-shade{height:var(--hero-image-height);bottom:auto;background:linear-gradient(to top,var(--deep),transparent 25%);pointer-events:none}
  .protein-future .hero-inner{padding-top:18px}
 }
 
-@media screen and (max-width:767px) and (prefers-reduced-motion:no-preference){
- .hero-video.is-playing{display:block;position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:64% center;pointer-events:none}
+@media screen and (prefers-reduced-motion:no-preference){
+ .hero-video.is-playing{display:block;position:absolute;inset:0;pointer-events:none}
 }
 
 /* Generated editorial imagery: responsive, lazy-loaded and language-neutral. */
